@@ -16,7 +16,7 @@
 
     <nav>
 
-      <div class="logo">
+        <div class="logo">
 
             <img src="logo.png" alt="Dzo'ay Architects Logo">
         
@@ -24,9 +24,15 @@
 
         </div>
 
-        <button class="menu-btn" onclick="toggleMenu()">
-            ☰
-        </button>
+        <div class="nav-controls">
+            <button class="menu-btn" onclick="toggleMenu()">
+                ☰
+            </button>
+
+            <button id="dark-mode-toggle">
+                🌙
+            </button>
+        </div>
 
         <div id="nav-links">
 
@@ -39,10 +45,6 @@
 
         </div>
 
-        <button id="dark-mode-toggle">
-            🌙
-        </button>
-
     </nav>
 
     <div class="content">
@@ -54,26 +56,29 @@
             sustainable and functional spaces that improve people's lives.
         </p>
 
-        <div class="stat-box">
-            <h2 class="counter" data-target="5">0</h2>
-            <p>Academic Projects</p>
-        </div>
+        <section class="stats about-stats">
 
-        <div class="stat-box">
-            <h2 class="counter" data-target="3">0</h2>
-            <p>Design Competitions</p>
-        </div>
+            <div class="stat-box">
+                <h2 class="counter" data-target="5">0</h2>
+                <p>Academic Projects</p>
+            </div>
 
-        <div class="stat-box">
-            <h2 class="counter" data-target="100">0</h2>
-            <p>Commitment to Quality</p>
-        </div>
+            <div class="stat-box">
+                <h2 class="counter" data-target="3">0</h2>
+                <p>Design Competitions</p>
+            </div>
 
-        <div class="stat-box">
-            <h2 class="counter" data-target="24">0</h2>
-            <p>Client Support</p>
-        </div>
+            <div class="stat-box">
+                <h2 class="counter" data-target="100" data-suffix="%">0</h2>
+                <p>Commitment to Quality</p>
+            </div>
 
+            <div class="stat-box">
+                <h2 class="counter" data-target="24">0</h2>
+                <p>Client Support</p>
+            </div>
+
+        </section>
 
         <p>
             We specialize in residential, commercial and cultural projects,
@@ -82,30 +87,49 @@
 
     </div>
 
-        </section>
-
     <section class="stats">
 
         <div class="stat-box">
-            <h2>50+</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="50">0</h2>
+                <span class="counter-plus">+</span>
+            </div>
             <p>Projects Completed</p>
         </div>
 
         <div class="stat-box">
-            <h2>10+</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="5">0</h2>
+                <span class="counter-plus">+</span>
+            </div>
             <p>Years Experience</p>
         </div>
 
         <div class="stat-box">
-            <h2>20+</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="20">0</h2>
+                <span class="counter-plus">+</span>
+            </div>
             <p>Happy Clients</p>
         </div>
 
         <div class="stat-box">
-            <h2>3</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="3">0</h2>
+            </div>
             <p>Design Awards</p>
         </div>
 
+    </section>
+
+    <section class="association">
+        <h2>Our Associates:</h2>
+
+        <a href="https://dzo'ay-estates.com" target="_blank" class="associate-card">
+            <img src="logo2.png" alt="Dzo'ay Estates Logo">
+            <h3>Dzo'ay Estates</h3>
+            <p>Your Property Realtor</p>
+        </a>
     </section>
 
 <footer>

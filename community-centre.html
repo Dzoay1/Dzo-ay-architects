@@ -1,16 +1,12 @@
-
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Community Center</title>
+    <title>Community Centre | Dzo'ay Architects</title>
 
     <link rel="stylesheet" href="style.css">
-
+    <link rel="icon" type="image/png" href="favicon.png">
 </head>
 
 <body>
@@ -18,82 +14,94 @@
 <nav>
 
     <div class="logo">
+        <img src="logo.png" alt="Dzo'ay Architects Logo">
+        <h2>Dzo'ay Architects</h2>
+    </div>
 
-            <img src="logo.png" alt="Dzo'ay Architects Logo">
+   <div class="nav-controls">
+            <button class="menu-btn" onclick="toggleMenu()">
+                ☰
+            </button>
+
+            <button id="dark-mode-toggle">
+                🌙
+            </button>
+    </div>
+
+    <div id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
         
-            <h2>Dzo'ay Architects</h2>
+    </div>
 
-        </div>
+    
 
-        <button class="menu-btn" onclick="toggleMenu()">
-            ☰
-        </button>
-
-        <div id="nav-links">
-
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="services.html">Services</a>
-            <a href="team.html">Team</a>
-            <a href="contact.html">Contact</a>
-
-        </div>
-
-        <button id="dark-mode-toggle">
-            🌙
-        </button>
-        
 </nav>
 
 <section class="project-page">
 
-        <div class="project-metrics">
+    <img src="pic-2.jpg" alt="Community Centre">
 
-            <div>
-                <h2>2500m²</h2>
-                <p>Site Area</p>
-            </div>
+    <h1>Community Centre</h1>
 
-            <div>
-                <h2>2026</h2>
-                <p>Completion Year</p>
-            </div>
+    <p class="project-type">Institutional Project</p>
 
-            <div>
-                <h2>3</h2>
-                <p>Storeys</p>
-            </div>
+    <div class="project-metrics">
 
+        <div>
+            <h2>4,500 m²</h2>
+            <p>Floor Area</p>
         </div>
 
-    <img src="pic-2.jpg" alt="Community Center">
+        <div>
+            <h2>2025</h2>
+            <p>Year Designed</p>
+        </div>
 
-    <h1>Community Center</h1>
-
-    <p>
-        A public gathering and learning facility designed to
-        strengthen community interaction and engagement.
-    </p>
-
-</section>
-
-    <div class="project-navigation">
-
-        <a href="museum.html" class="btn">
-            ← Previous Project
-        </a>
+        <div>
+            <h2>Public</h2>
+            <p>Client</p>
+        </div>
 
     </div>
 
+    <div class="project-story">
+
+        <h2>Project Overview</h2>
+
+        <p>
+            The Community Centre was designed to serve as a welcoming public
+            space where residents can gather for education, recreation,
+            cultural activities and community engagement. The design promotes
+            accessibility, sustainability and flexibility through open
+            gathering spaces, naturally lit interiors and landscaped outdoor
+            areas.
+        </p>
+
+        <p>
+            The project incorporates multipurpose halls, meeting rooms,
+            learning spaces and recreational facilities while emphasizing
+            energy-efficient design and durable materials suitable for
+            long-term public use.
+        </p>
+
+    </div>
+
+    <div class="project-navigation">
+        <a href="villa.html" class="btn">Next Project →</a>
+    </div>
+
+</section>
+
 <footer>
-
-    <p>&copy; 2026 Dzo'ay Architects. All rights reserved.</p>
-
+    <p>&copy; 2026 Dzo'ay Architects. All Rights Reserved.</p>
 </footer>
 
 <script src="script.js"></script>
 
 </body>
-
 </html>

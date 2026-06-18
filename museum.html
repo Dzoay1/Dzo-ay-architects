@@ -1,98 +1,103 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Heritage Museum</title>
+    <title>Heritage Museum | Dzo'ay Architects</title>
 
     <link rel="stylesheet" href="style.css">
-
+    <link rel="icon" type="image/png" href="favicon.png">
 </head>
 
 <body>
 
 <nav>
-    
-   <div class="logo">
 
-            <img src="logo.png" alt="Dzo'ay Architects Logo">
-        
-            <h2>Dzo'ay Architects</h2>
+    <div class="logo">
+        <img src="logo.png" alt="Dzo'ay Architects Logo">
+        <h2>Dzo'ay Architects</h2>
+    </div>
 
-        </div>
+    <div class="nav-controls">
+            <button class="menu-btn" onclick="toggleMenu()">
+                ☰
+            </button>
 
-        <button class="menu-btn" onclick="toggleMenu()">
-            ☰
-        </button>
+            <button id="dark-mode-toggle">
+                🌙
+            </button>
+    </div>
 
-        <div id="nav-links">
-
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="projects.html">Projects</a>
-            <a href="services.html">Services</a>
-            <a href="team.html">Team</a>
-            <a href="contact.html">Contact</a>
-
-        </div>
-
-        <button id="dark-mode-toggle">
-            🌙
-        </button>
+    <div id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+    </div>
 
 </nav>
 
 <section class="project-page">
 
-    <img src="pic-3.jpg" alt="Museum">
+    <img src="pic-3.jpg" alt="Heritage Museum">
 
     <h1>Heritage Museum</h1>
 
+    <p class="project-type">Cultural Project</p>
+
     <div class="project-metrics">
 
-            <div>
-                <h2>2500m²</h2>
-                <p>Site Area</p>
-            </div>
-
-            <div>
-                <h2>2026</h2>
-                <p>Completion Year</p>
-            </div>
-
-            <div>
-                <h2>3</h2>
-                <p>Storeys</p>
-            </div>
-
+        <div>
+            <h2>3,200 m²</h2>
+            <p>Floor Area</p>
         </div>
 
-    <p>
-        A cultural conservation facility designed to preserve
-        local history while creating an engaging visitor experience.
-    </p>
+        <div>
+            <h2>2025</h2>
+            <p>Year Designed</p>
+        </div>
 
-</section>
-
-    <div class="project-navigation">
-
-        <a href="community-centre.html" class="btn">
-            Next Project →
-        </a>
+        <div>
+            <h2>Public</h2>
+            <p>Client</p>
+        </div>
 
     </div>
 
+    <div class="project-story">
+
+        <h2>Project Overview</h2>
+
+        <p>
+            The Heritage Museum celebrates local history and cultural identity
+            through thoughtfully designed exhibition spaces, educational
+            facilities and interactive galleries. The architecture blends
+            contemporary design principles with inspiration drawn from
+            traditional forms and materials.
+        </p>
+
+        <p>
+            Natural lighting, flexible gallery spaces and landscaped outdoor
+            courtyards create an engaging visitor experience while ensuring
+            the preservation of valuable cultural artefacts and historical
+            collections.
+        </p>
+
+    </div>
+
+    <div class="project-navigation">
+        <a href="community-centre.html" class="btn">Next Project →</a>
+    </div>
+
+</section>
+
 <footer>
-
-    <p>&copy; 2026 Dzo'ay Architects. All rights reserved.</p>
-
+    <p>&copy; 2026 Dzo'ay Architects. All Rights Reserved.</p>
 </footer>
 
 <script src="script.js"></script>
 
 </body>
-
 </html>

@@ -23,9 +23,15 @@
 
         </div>
 
-        <button class="menu-btn" onclick="toggleMenu()">
-            ☰
-        </button>
+        <div class="nav-controls">
+            <button class="menu-btn" onclick="toggleMenu()">
+                ☰
+            </button>
+
+            <button id="dark-mode-toggle">
+                🌙
+            </button>
+        </div>
 
         <div id="nav-links">
 
@@ -38,56 +44,13 @@
 
         </div>
 
-        <button id="dark-mode-toggle">
-            🌙
-        </button>
-
     </nav>
 
-    <section class="featured-project">
-
-        <h2>Featured Project</h2>
-
-        <img src="pic-2.jpg" alt="Featured Project">
-
-        <h3>Residential Villa</h3>
-
-        <p>
-            A contemporary residence emphasizing light,
-            openness and connection to landscape.
-        </p>
-
-        <a href="villa.html" class="btn">
-            Explore Project
-        </a>
-
-    </section>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="5">0</h2>
-        <p>Academic Projects</p>
-    </div>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="3">0</h2>
-        <p>Design Competitions</p>
-    </div>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="100">0</h2>
-        <p>Commitment to Quality</p>
-    </div>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="24">0</h2>
-        <p>Client Support</p>
-    </div>
-
-    <section class="hero">
+    <section class="hero home-hero">
 
         <img src="pic-1.jpg" alt="Architecture">
 
-       <div class="hero-text">
+        <div class="hero-text">
 
             <h1>Transforming Your Vision Into Reality</h1>
 
@@ -110,103 +73,160 @@
     <section class="stats">
 
         <div class="stat-box">
-           <h2 class="counter" data-target="50">0</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="50">0</h2>
+                <span class="counter-plus">+</span>
+            </div>
             <p>Projects Completed</p>
         </div>
 
         <div class="stat-box">
-            <h2 class="counter" data-target="10">0</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="5">0</h2>
+                <span class="counter-plus">+</span>
+            </div>
             <p>Years Experience</p>
         </div>
 
         <div class="stat-box">
-            <h2 class="counter" data-target="20">0</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="20">0</h2>
+                <span class="counter-plus">+</span>
+            </div>
             <p>Happy Clients</p>
         </div>
 
         <div class="stat-box">
-            <h2 class="counter" data-target="3">0</h2>
+            <div class="counter-wrap">
+                <h2 class="counter" data-target="3">0</h2>
+            </div>
             <p>Design Awards</p>
         </div>
 
-</section>
+    </section>
 
+    <section class="services">
+
+        <h1>Our Services</h1>
+
+        <div class="service-container">
+
+            <div class="card">
+                <h3>Architectural Design</h3>
+                <p>Concept development and complete building design.</p>
+            </div>
+
+            <div class="card">
+                <h3>Urban Planning</h3>
+                <p>Planning sustainable and functional communities.</p>
+            </div>
+
+            <div class="card">
+                <h3>Interior Design</h3>
+                <p>Creating inspiring and functional interior spaces.</p>
+            </div>
+
+            <div class="card">
+                <h3>Project Management</h3>
+                <p>Coordinating projects from inception to completion.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="featured-project">
+
+        <h2>Featured Project</h2>
+
+        <img src="pic-2.jpg" alt="Featured Project">
+
+        <h3>Residential Villa</h3>
+
+        <p>
+            A contemporary residence emphasizing light,
+            openness and connection to landscape.
+        </p>
+
+        <a href="villa.html" class="btn">
+            Explore Project
+        </a>
+
+    </section>
 
     <section class="projects">
 
-            <h2>Our Projects</h2>
+        <h2>Our Projects</h2>
 
-            <div class="project-container">
+        <div class="project-container">
 
-                <a href="villa.html" class="project-link">
+            <a href="villa.html" class="project-link">
 
-                    <div class="card">
+                <div class="card">
 
-                        <img src="pic-2.jpg" alt="Villa">
+                    <img src="pic-2.jpg" alt="Villa">
 
-                        <h3>Residential Villa</h3>
+                    <h3>Residential Villa</h3>
 
-                        <p>Modern family residence.</p>
+                    <p>Modern family residence.</p>
 
-                    </div>
+                </div>
 
-                </a>
+            </a>
 
+            <a href="museum.html" class="project-link">
 
-                <a href="museum.html" class="project-link">
+                <div class="card">
 
-                    <div class="card">
+                    <img src="pic-3.jpg" alt="Heritage Museum">
 
-                        <img src="pic-3.jpg" alt="Heritage Museum">
+                    <h3>Heritage Museum</h3>
 
-                        <h3>Heritage Museum</h3>
+                    <p>Cultural conservation facility.</p>
 
-                        <p>Cultural conservation facility.</p>
+                </div>
 
-                    </div>
+            </a>
 
-                </a>
+            <a href="community-centre.html" class="project-link">
 
+                <div class="card">
 
-                <a href="community-centre.html" class="project-link">
+                    <img src="pic-3.jpg" alt="Community Centre">
 
-                    <div class="card">
+                    <h3>Community Centre</h3>
 
-                        <img src="pic-3.jpg" alt="Community Centre">
+                    <p>Public gathering and learning space.</p>
 
-                        <h3>Community Centre</h3>
+                </div>
 
-                        <p>Public gathering and learning space.</p>
+            </a>
 
-                    </div>
+        </div>
 
-                </a>
+    </section>
 
-            </div>
+    <section class="content">
 
-        </section>
-
-        <section class="content">
-
-        <h1>Transforming Your Vision Into Reality</h1>
+        <h1>Ready to Start Your Project?</h1>
 
         <p>
-            <strong>We are always open to serve you.<br>Excellence and competence enhanced by a team of qualified staff.<br>Ready to satisfy your need with the very best.</strong> 
+            <strong>We are always open to serve you.<br>Excellence and competence enhanced by a team of qualified staff.<br>Ready to satisfy your need with the very best.</strong>
         </p>
 
-         <a href="contact.html" class="btn">
-                        Contact Us
-                    </a>
+        <a href="contact.html" class="btn">
+            Contact Us
+        </a>
 
-        </section>
+    </section>
 
-<footer>
+    <footer>
 
-    <p>&copy; 2026 Dzo'ay Architects. All rights reserved.</p>
+        <p>&copy; 2026 Dzo'ay Architects. All rights reserved.</p>
 
-</footer>
+    </footer>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 
